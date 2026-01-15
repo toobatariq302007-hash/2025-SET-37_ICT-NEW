@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+body, html{
+    box-sizing: border-box;
+    margin:0px;
+    padding: 0px;
+    overflow-x: hidden;
+}
+
+.main-container{
+    padding: 20px 0px;
+    background-color: #fee2cb;
+}
+        .main{
+            display: flex;
+            width: 800px;
+            margin:0px auto;
+            gap:30px;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+        }
+
+        .container{
+                height: 400px;
+            width: 400px;
+            margin:0px auto;
+            border-radius: 7px;
+        box-shadow: 0px 0px 3px 1px #00000021;
+            padding:15px;
+            margin:0px;
+        }
+        .registration-container{
+          background-color: #d5f4e6;
+        }
+
+        .contant-us-container{
+              background-color: #f6d6ad;
+        }
+
+    .title{
+            text-align: center;
+         }
+
+         .form-element{
+            display: flex;
+            flex-direction: column;
+            margin:10px 0px;
+         }
+
+           .form-element label{
+            font-weight: bold;
+           }
+
+           .form-element input, .form-element textarea{
+            width: 100;
+            border:none;
+            padding:8px;
+            margin-top:5px;
+           }
+
+           .checkbox{
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            gap:15px;
+           }
+
+           #submit{
+             background: linear-gradient(45deg, #FF708f, #ff9571);
+             color:white;
+           }
+
+           /* moobile responsve */
+
+           @media screen and (max-width:768px){
+             .main{
+            display: flex;
+            flex-direction: column;
+            height: auto;
+            width: 100%;
+
+        }
+
+        .container{
+            width: 80%;
+        }
+
+           }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+    <div class="main">
+    <div class="registration-container container">
+<h2 class="title">Registration</h2>
+<form>
+    <div class="form-element">
+    <label for="name">Full Name</label>
+    <input type="text" name="" placeholder="Enter your full name" id="name">
+    </div>
+
+      <div class="form-element">
+    <label for="email">Email</label>
+    <input type="email" name="" placeholder="Enter you email" id="email">
+    </div>
+
+     <div class="form-element">
+    <label for="password">Password</label>
+    <input type="text" name="" placeholder="Enter a password" id="password">
+    </div>
+
+      <div class="form-element">
+        <div class="checkbox">
+    <input type="checkbox" name="submit"><span>I agree to the terms</span>
+</div>    
+</div>
+
+     <div class="form-element">
+    <input id="submit" type="submit" name="submit" value="Register!">  
+</div>
+</form>
+    </div>
+
+    <div class="contant-us-container container">
+<h2 class="title">Contact Us</h2>
+<form>
+    <div class="form-element">
+    <label for="name">Name</label>
+    <input type="text" name="" placeholder="Enter your name" id="name">
+    </div>
+
+      <div class="form-element">
+    <label for="email">Email</label>
+    <input type="email" name="" placeholder="Enter you email" id="email">
+    </div>
+
+     <div class="form-element">
+    <label for="message">Message</label>
+   <textarea name="message" id="message" rows="5" cols="3" placeholder="Type your message"></textarea>
+  
+    </div>
+
+     <div class="form-element">
+    <input id="submit" type="submit" name="submit" value="Send Message">  
+</div>
+</form>
+    </div>
+    </div>
+    </div>
+</body>
+</html>
